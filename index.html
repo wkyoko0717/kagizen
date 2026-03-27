@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>鍵善良房 — Kagizen Yoshifusa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Shippori+Mincho:wght@400;500;600;700&family=Noto+Serif+JP:wght@200;300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="is-loading">
+
+  <!-- ローディング画面 -->
+  <div class="loader" id="loader">
+    <div class="loader__inner">
+      <div class="loader__logo">
+        <!-- <span class="loader__kanji">鍵</span>
+        <span class="loader__kanji">善</span>
+        <span class="loader__kanji">良</span>
+        <span class="loader__kanji">房</span> -->
+        <!-- <img src="./images/text_logo.png" alt="鍵善良房"> -->
+      </div>
+      <div class="loader__line"></div>
+      <p class="loader__en">Kagizen Yoshifusa</p>
+      <p class="loader__year">Est. 1849</p>
+    </div>
+  </div>
+
+  <!-- カーソル -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- ナビゲーション -->
+  <header class="header" id="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-ja"><img src="./images/text_logo.png" alt="鍵善良房"></span>
+        <span class="header__logo-en">KAGIZEN YOSHIFUSA</span>
+      </a>
+      <nav class="nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a href="#about" class="nav__link">お店について</a></li>
+          <li class="nav__item"><a href="#sweets" class="nav__link">お菓子</a></li>
+          <li class="nav__item"><a href="#gallery" class="nav__link">ギャラリー</a></li>
+          <li class="nav__item"><a href="#history" class="nav__link">歴史</a></li>
+          <li class="nav__item"><a href="#access" class="nav__link">アクセス</a></li>
+        </ul>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="メニュー">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- モバイルメニュー -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul class="mobile-menu__list">
+      <li><a href="#about" class="mobile-menu__link">お店について</a></li>
+      <li><a href="#sweets" class="mobile-menu__link">お菓子</a></li>
+      <li><a href="#gallery" class="mobile-menu__link">ギャラリー</a></li>
+      <li><a href="#history" class="mobile-menu__link">歴史</a></li>
+      <li><a href="#access" class="mobile-menu__link">アクセス</a></li>
+    </ul>
+  </div>
+
+  <main>
+
+    <!-- ヒーローセクション -->
+    <section class="hero" id="hero">
+      <div class="hero__bg">
+        <div class="hero__bg-layer hero__bg-layer--1"></div>
+        <div class="hero__bg-layer hero__bg-layer--2"></div>
+        <div class="hero__image"><img src="./images/mochi.png" alt=""></div>
+      </div>
+      <div class="hero__noise"></div>
+
+      <div class="hero__content">
+        <div class="hero__vertical-text">
+          <span class="writing-vertical">京の菓子処</span>
+        </div>
+
+        <div class="hero__main">
+          <p class="hero__label">KYOTO CONFECTIONERY SINCE 1849</p>
+          <h1 class="hero__title">
+            <span class="hero__title-ja">鍵善<br>良房</span>
+          </h1>
+          <p class="hero__subtitle">Kagizen Yoshifusa</p>
+          <p class="hero__tagline">京の歳時記とともに、<br>一菓に心を宿す</p>
+          <a href="#about" class="hero__cta">
+            <span>物語を読む</span>
+            <svg viewBox="0 0 40 1" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <line x1="0" y1="0.5" x2="40" y2="0.5" stroke="currentColor" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="hero__scroll-hint">
+          <div class="hero__scroll-line"></div>
+          <span>SCROLL</span>
+        </div>
+      </div>
+
+      <!-- 浮遊する桜の花びら -->
+      <div class="hero__petals" aria-hidden="true">
+        <div class="petal petal--1"></div>
+        <div class="petal petal--2"></div>
+        <div class="petal petal--3"></div>
+        <div class="petal petal--4"></div>
+        <div class="petal petal--5"></div>
+        <div class="petal petal--6"></div>
+      </div>
+
+      <div class="hero__gsap-petals" aria-hidden="true">
+      </div>
+
+    </section>
+
+    <!-- ブランドステートメント -->
+    <section class="statement">
+      <div class="statement__inner">
+        <div class="statement__text-block">
+          <p class="statement__en" data-scroll-reveal>A Legacy of<br>"Kuzukiri"</p>
+          <!-- <p class="statement__en statement__en--italic" data-scroll-reveal>Sweetness</p> -->
+          <!-- <div class="statement__divider" data-scroll-reveal></div> -->
+          <p class="statement__ja writing-vertical-block" data-scroll-reveal>
+            嘉永元年より、京の四季とともに歩んできた。
+          </p>
+        </div>
+        <div class="statement__image-wrap" data-parallax>
+          <div class="statement__image statement__image--1">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/05/EDY4922.jpg" alt="葛切り" loading="lazy"
+              onerror="this.closest('.statement__image').classList.add('img-placeholder')">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- アバウトセクション -->
+    <section class="about" id="about">
+      <div class="about__bg-text" aria-hidden="true">KAGIZEN</div>
+      <div class="about__inner">
+        <div class="about__image-cluster">
+          <div class="about__img about__img--main" data-parallax="0.1">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/05/EDY4896.jpg" alt="和菓子" loading="lazy"
+              onerror="this.closest('.about__img').classList.add('img-placeholder')">
+          </div>
+          <div class="about__img about__img--sub" data-parallax="0.2">
+            <img src="https://www.kagizen.co.jp/wp/wp-content/themes/kagizen/assets/img/store/shijo/001.jpg" alt="店舗"
+              loading="lazy" onerror="this.closest('.about__img').classList.add('img-placeholder')">
+          </div>
+          <div class="about__img-label">
+            <span>SINCE</span>
+            <strong>1849</strong>
+          </div>
+        </div>
+
+        <div class="about__content">
+          <span class="section-label" data-scroll-reveal>About</span>
+          <h2 class="about__title" data-scroll-reveal>
+            <span class="writing-vertical-inline">職人の心</span>
+          </h2>
+          <div class="about__text" data-scroll-reveal>
+            <p>
+              嘉永元年、祇園のほとりに生まれた鍵善良房。<br>
+              百七十余年の時を超え、今も変わらぬ姿で<br>
+              京の暮らしに寄り添ってきました。
+            </p>
+            <p>
+              四季の移ろいをひと菓に宿し、<br>
+              見る人の心に静かな感動をもたらす。<br>
+              それが鍵善良房の変わらぬ願いです。
+            </p>
+          </div>
+          <div class="about__en-quote" data-scroll-reveal>
+            <p>"Each sweet tells the story<br>of Kyoto's four seasons."</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- スイーツセクション -->
+    <section class="sweets" id="sweets">
+      <div class="sweets__header">
+        <span class="section-label" data-scroll-reveal>Our Sweets</span>
+        <h2 class="sweets__title" data-scroll-reveal>季節の銘菓</h2>
+        <p class="sweets__subtitle" data-scroll-reveal>Seasonal Confections</p>
+      </div>
+
+      <div class="sweets__marquee" aria-hidden="true">
+        <div class="sweets__marquee-inner">
+          <span>葛切り</span>
+          <span>·</span>
+          <span>くずきり</span>
+          <span>·</span>
+          <span>KUZUKIRI</span>
+          <span>·</span>
+          <span>水無月</span>
+          <span>·</span>
+          <span>MINAZUKI</span>
+          <span>·</span>
+          <span>上生菓子</span>
+          <span>·</span>
+          <span>JYONAMAGASHI</span>
+          <span>·</span>
+          <span>葛切り</span>
+          <span>·</span>
+          <span>くずきり</span>
+          <span>·</span>
+          <span>KUZUKIRI</span>
+          <span>·</span>
+          <span>水無月</span>
+          <span>·</span>
+          <span>MINAZUKI</span>
+          <span>·</span>
+          <span>上生菓子</span>
+          <span>·</span>
+          <span>JYONAMAGASHI</span>
+          <span>·</span>
+        </div>
+      </div>
+
+      <div class="sweets__grid">
+        <div class="sweets__item sweets__item--featured" data-scroll-reveal>
+          <div class="sweets__item-image">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/05/EDY4908.jpg" alt="葛切り" loading="lazy"
+              onerror="this.closest('.sweets__item-image').classList.add('img-placeholder')">
+            <div class="sweets__item-overlay"></div>
+          </div>
+          <div class="sweets__item-info">
+            <span class="sweets__item-season">通年</span>
+            <h3 class="sweets__item-name">葛切り</h3>
+            <p class="sweets__item-en">Kuzukiri</p>
+            <p class="sweets__item-desc">吉野の本葛を使った鍵善の代名詞。<br>透き通る涼しさが口いっぱいに広がります。</p>
+          </div>
+        </div>
+
+        <div class="sweets__item" data-scroll-reveal>
+          <div class="sweets__item-image">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/07/5_3_EDY2580.jpg" alt="上生菓子" loading="lazy"
+              onerror="this.closest('.sweets__item-image').classList.add('img-placeholder')">
+            <div class="sweets__item-overlay"></div>
+          </div>
+          <div class="sweets__item-info">
+            <span class="sweets__item-season">季節限定</span>
+            <h3 class="sweets__item-name">上生菓子</h3>
+            <p class="sweets__item-en">Jyonamagashi</p>
+          </div>
+        </div>
+
+        <div class="sweets__item" data-scroll-reveal>
+          <div class="sweets__item-image">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/07/3_EDY3130.jpg" alt="水無月" loading="lazy"
+              onerror="this.closest('.sweets__item-image').classList.add('img-placeholder')">
+            <div class="sweets__item-overlay"></div>
+          </div>
+          <div class="sweets__item-info">
+            <span class="sweets__item-season">夏季限定</span>
+            <h3 class="sweets__item-name">水無月</h3>
+            <p class="sweets__item-en">Minazuki</p>
+          </div>
+        </div>
+
+        <div class="sweets__item" data-scroll-reveal>
+          <div class="sweets__item-image">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/07/3_EDY33981.jpg" alt="お菓子" loading="lazy"
+              onerror="this.closest('.sweets__item-image').classList.add('img-placeholder')">
+            <div class="sweets__item-overlay"></div>
+          </div>
+          <div class="sweets__item-info">
+            <span class="sweets__item-season">通年</span>
+            <h3 class="sweets__item-name">棹物菓子</h3>
+            <p class="sweets__item-en">Sao-mono</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- パララックス間幕 -->
+    <section class="interlude">
+      <div class="interlude__bg" data-parallax-bg>
+        <div class="interlude__bg-inner"></div>
+      </div>
+      <div class="interlude__content">
+        <div class="interlude__text-vertical writing-vertical">
+          <p>京の四季と共に</p>
+        </div>
+        <div class="interlude__quote">
+          <p class="interlude__quote-en">
+            "The heart of Kyoto<br>lives in every sweet"
+          </p>
+          <div class="interlude__quote-line"></div>
+          <p class="interlude__quote-ja">菓子に宿る、京の心</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ギャラリーセクション -->
+    <section class="gallery" id="gallery">
+      <div class="gallery__header">
+        <span class="section-label" data-scroll-reveal>Gallery</span>
+        <h2 class="gallery__title" data-scroll-reveal>美の記憶</h2>
+      </div>
+
+      <div class="gallery__grid">
+        <div class="gallery__item gallery__item--large" data-scroll-reveal>
+          <div class="gallery__item-inner">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/05/EDY4922.jpg" alt="和菓子1" loading="lazy"
+              onerror="this.closest('.gallery__item-inner').classList.add('img-placeholder')">
+            <div class="gallery__item-overlay">
+              <p>葛切りの透明感</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-scroll-reveal>
+          <div class="gallery__item-inner">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/07/3_3_EDY2476.jpg" alt="和菓子2" loading="lazy"
+              onerror="this.closest('.gallery__item-inner').classList.add('img-placeholder')">
+            <div class="gallery__item-overlay">
+              <p>春の上生菓子</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-scroll-reveal>
+          <div class="gallery__item-inner">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/07/5_EDY3764.jpg" alt="和菓子3" loading="lazy"
+              onerror="this.closest('.gallery__item-inner').classList.add('img-placeholder')">
+            <div class="gallery__item-overlay">
+              <p>秋の彩り</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item gallery__item--wide" data-scroll-reveal>
+          <div class="gallery__item-inner">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/07/3_EDY30341.jpg" alt="和菓子4" loading="lazy"
+              onerror="this.closest('.gallery__item-inner').classList.add('img-placeholder')">
+            <div class="gallery__item-overlay">
+              <p>冬の静寂</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-scroll-reveal>
+          <div class="gallery__item-inner">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/07/d774a84717a327a570510aa176066525.jpg"
+              alt="和菓子5" loading="lazy" onerror="this.closest('.gallery__item-inner').classList.add('img-placeholder')">
+            <div class="gallery__item-overlay">
+              <p>干菓子の意匠</p>
+            </div>
+          </div>
+        </div>
+        <div class="gallery__item" data-scroll-reveal>
+          <div class="gallery__item-inner">
+            <img src="https://www.kagizen.co.jp/wp-content/uploads/2012/07/2_EDY1599.jpg" alt="和菓子6" loading="lazy"
+              onerror="this.closest('.gallery__item-inner').classList.add('img-placeholder')">
+            <div class="gallery__item-overlay">
+              <p>匠の技</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ヒストリーセクション -->
+    <section class="history" id="history">
+      <div class="history__bg-text" aria-hidden="true">1849</div>
+      <div class="history__inner">
+        <div class="history__header">
+          <span class="section-label" data-scroll-reveal>History</span>
+          <h2 class="history__title" data-scroll-reveal>
+            <!-- <span class="writing-vertical-inline">百七十余年の歩み</span> -->
+            <span>百七十余年の歩み</span>
+          </h2>
+        </div>
+
+        <div class="history__timeline">
+          <div class="history__timeline-line"></div>
+
+          <div class="history__event" data-scroll-reveal>
+            <div class="history__event-year">1849</div>
+            <div class="history__event-content">
+              <span class="history__event-era">嘉永元年</span>
+              <h3 class="history__event-title">創業</h3>
+              <p>祇園・四条通に鍵善良房を創業。京の菓子文化の担い手として歩みを始める。</p>
+            </div>
+          </div>
+
+          <div class="history__event" data-scroll-reveal>
+            <div class="history__event-year">明治</div>
+            <div class="history__event-content">
+              <span class="history__event-era">明治時代</span>
+              <h3 class="history__event-title">葛切りの確立</h3>
+              <p>吉野の本葛を使った「葛切り」が鍵善の代名詞として広く知られるようになる。</p>
+            </div>
+          </div>
+
+          <div class="history__event" data-scroll-reveal>
+            <div class="history__event-year">昭和</div>
+            <div class="history__event-content">
+              <span class="history__event-era">昭和時代</span>
+              <h3 class="history__event-title">伝統の継承</h3>
+              <p>祗園の地で代々受け継がれた技と心を守りながら、時代に愛される和菓子を作り続ける。</p>
+            </div>
+          </div>
+
+          <div class="history__event" data-scroll-reveal>
+            <div class="history__event-year">現在</div>
+            <div class="history__event-content">
+              <span class="history__event-era">令和</span>
+              <h3 class="history__event-title">伝統と革新</h3>
+              <p>百七十余年の伝統を守りながら、新たな感性で京菓子の魅力を世界へ発信。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- アクセスセクション -->
+    <section class="access" id="access">
+      <div class="access__inner">
+        <div class="access__content">
+          <span class="section-label" data-scroll-reveal>Access</span>
+          <h2 class="access__title" data-scroll-reveal>店舗情報</h2>
+
+          <div class="access__info" data-scroll-reveal>
+            <dl class="access__dl">
+              <dt>本店</dt>
+              <dd>
+                〒605-0073<br>
+                京都市東山区祇園町北側264番地
+              </dd>
+              <dt>TEL</dt>
+              <dd>075-561-1818</dd>
+              <dt>営業時間</dt>
+              <dd>9:00〜18:00</dd>
+              <dt>定休日</dt>
+              <dd>月曜日（祝日の場合は翌日）</dd>
+            </dl>
+          </div>
+
+          <a href="https://www.kagizen.co.jp/" target="_blank" rel="noopener" class="access__link" data-scroll-reveal>
+            <span>公式サイトへ</span>
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 17L17 7M17 7H7M17 7V17" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="access__map-area" data-scroll-reveal>
+          <div class="access__map-frame">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3268.2316!2d135.7784!3d35.0039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x600108e8b4deeab3%3A0x4f8d17f5e97c5e2a!2z6bSJ5ZKM6Imv5bqX!5e0!3m2!1sja!2sjp!4v1"
+              width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade" title="鍵善良房 地図">
+            </iframe>
+          </div>
+          <div class="access__map-deco">
+            <span class="writing-vertical">祇園</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__logo">
+          <span class="footer__logo-ja">鍵善良房</span>
+          <span class="footer__logo-en">KAGIZEN YOSHIFUSA</span>
+        </div>
+        <div class="footer__tagline writing-vertical">
+          京の菓子処
+        </div>
+      </div>
+      <div class="footer__divider"></div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; 2024 Kagizen Yoshifusa. All rights reserved.</p>
+        <p class="footer__address">京都市東山区祇園町北側264番地</p>
+      </div>
+    </div>
+    <div class="footer__bg-text" aria-hidden="true">嘉永元年</div>
+  </footer>
+
+  <!-- GSAPライブラリ -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollToPlugin.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
