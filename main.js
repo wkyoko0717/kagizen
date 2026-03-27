@@ -64,6 +64,7 @@ function initHeroAnimation() {
   const tl = gsap.timeline({ defaults: { ease: 'power3.out' } });
 
   tl.to('.hero__label', { opacity: 1, y: 0, duration: 0.8 })
+    .to('.hero__image', { opacity: 0.7, y: 0, duration: 1.5 }, '-=0.4')
     .to('.hero__title-ja', { opacity: 0.7, y: 0, duration: 1.0 }, '-=0.4')
     .to('.hero__subtitle', { opacity: 1, y: 0, duration: 0.7 }, '-=0.6')
     .to('.hero__tagline', { opacity: 1, y: 0, duration: 0.7 }, '-=0.5')

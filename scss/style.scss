@@ -496,6 +496,7 @@ ol {
   right: 5%;
   z-index: 2;
   overflow: hidden;
+  opacity: 0;
   filter: drop-shadow(10px 30px 15px rgba(0, 0, 0, 0.8)) brightness(1.4);
 
   img {
